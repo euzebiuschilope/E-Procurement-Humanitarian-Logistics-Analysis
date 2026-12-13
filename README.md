@@ -13,6 +13,23 @@
 This study examined the relationship between electronic procurement practices and humanitarian logistics efficiency at the World Food Programme in Tanzania.
 
 The research investigated how digital procurement practices relate to operational efficiency and supplier coordination within humanitarian supply chains.
+## Statistical Research Dashboard
+
+![E-Procurement Statistical Analysis](procurement-regression.png)
+
+### Analytical Highlights
+
+- **50 respondents** participated in the study.
+- **35.9%** of the variation in reported logistics efficiency was explained by the regression model.
+- **E-Supplier Management** demonstrated the strongest positive association with logistics efficiency.
+- **E-Sourcing** showed a statistically significant positive association.
+- **E-Tendering** showed no statistically significant independent association.
+
+The findings highlight the importance of digital supplier coordination and electronic sourcing in humanitarian logistics.
+
+*Data visualization based on published research findings by Chilope and Nyaki (2026).*
+
+[View Full Research Publication](https://doi.org/10.5281/zenodo.23668808)
 
 ## Research Objectives
 
